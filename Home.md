@@ -100,7 +100,7 @@ Com base na pontuação das histórias, a velocidade do grupo na Sprint 1 foi 25
 ---
 
 ## Links Importantes
-- [Repositório no Github](https://github.com/BlueyHeeler/CAMAAR/wiki/_new)
+- [Repositório no Github](https://github.com/BlueyHeeler/CAMAAR)
 
 
 ---
