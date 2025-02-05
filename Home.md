@@ -1,4 +1,4 @@
-# Wiki - Sprint 1
+# Wiki - CAMAAR
 
 ## Informações do Grupo
 - **Integrantes**:
@@ -28,6 +28,7 @@
   - Usuários com perfil ADMINISTRADOR devem ter acesso ao botão "Gerenciamento".
   - Caso o login falhe, o sistema deve exibir a mensagem de erro "Invalid email or password".
 - **Responsável**: Erick Hideki Taira
+- **Status**: Feito
 
 ### Funcionalidade 2: [Homepage_admin]
 - **Descrição**: Permite que o usuário com perfil de ADMINISTRADOR visualize a página inicial e gerencie dados.
@@ -36,6 +37,7 @@
   - Deve ser possível interagir com os botões: "Importar Dados", "Editar Template", "Enviar Forms" e "Resultados".
   - Caso o botão "Gerenciamento" não seja exibido, o sistema está em estado inválido.
 - **Responsável**: Erick Hideki Taira
+- **Status**: Em andamento
 
 ### Funcionalidade 3: [Create_template]
 - **Descrição**: Permite que o administrador crie templates para melhor gerenciar os modelos do sistema.
@@ -45,8 +47,9 @@
   - Caso os campos obrigatórios não sejam preenchidos, o sistema deve exibir a mensagem de erro "Fill in the fields".
   - Após a criação bem-sucedida, o novo template deve ser exibido na página de templates.
 - **Responsável**: Guilherme de Melo Carozo
+- **Status**: Em andamento
 
-### Funcionalidade 4: [Homepage_participante]
+### Funcionalidade 4: [Homepage_estudante]
 - **Descrição**: Permite que o usuário com perfil de PARTICIPANTE visualize a página inicial e gerencie sua conta e avaliações de cursos.
 - **Regras de Negócio**:
   - O usuário deve conseguir acessar a página de perfil clicando em seu avatar.
@@ -54,6 +57,7 @@
   - O usuário deve conseguir selecionar um curso específico e responder ao formulário de avaliação.
   - O formulário de avaliação deve ser enviado corretamente após o preenchimento.
 - **Responsável**: Davi de Araujo Garcez Bueno
+- **Status**: Em andamento
 
 ### Funcionalidade 5: [Register]
 - **Descrição**: Permite que visitantes do sistema criem uma conta para acessar suas funcionalidades como um usuário do sistema.
@@ -63,6 +67,7 @@
   - Caso o registro falhe devido ao e-mail já estar em uso, o formulário deve permanecer preenchido, permitindo que o usuário corrija os dados sem perder o que foi inserido.
   - O usuário deve ser redirecionado para a página inicial após o registro bem-sucedido.
 - **Responsável**: João Pedro Felicio Pereira
+- **Status**: Feito
 
 ### Funcionalidade 6: [Release_forms_admin]
 - **Descrição**: Permite que administradores liberem formulários criados para turmas específicas.
@@ -73,6 +78,7 @@
   - Caso o formulário não seja associado corretamente, o sistema deve notificar o erro.
   - A página deve carregar corretamente; falhas no carregamento ou na funcionalidade são estados inválidos.
 - **Responsável**: Erick Hideki Taira
+- **Status**: Em andamento
 
 
 ---
