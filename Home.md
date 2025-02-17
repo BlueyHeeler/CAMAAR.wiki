@@ -105,6 +105,41 @@ Com base na pontuação das histórias, a velocidade do grupo na Sprint 1 foi 25
 
 ---
 
+## Sprint-3 (Final)
+### Entregas e Responsabilidades
+1. **Desenvolvimento de Novas Features**
+    - Responsável: Erick Hideki Taira
+    - Implementação de funcionalidades adicionais
+    - Melhorias na interface do usuário
+
+2. **Testes e Cobertura**
+    - Responsável: Davi de Araujo Garcez Bueno
+    - Implementação de testes Rspec
+    - Garantia de cobertura de código
+
+3. **Infraestrutura e Ferramentas**
+    - Responsável: João Pedro Felicio Pereira
+    - Criação e manutenção do Makefile
+    - Configuração do ambiente de desenvolvimento
+
+4. **Refatoração**
+    - Responsável: Erick Hideki Taira
+    - Refatoração das controllers
+    - Melhorias na qualidade de código
+
+5. **Documentação**
+    - Responsável: Erick Hideki Taira
+    - Comentários nos métodos da controladora para documentação automática e criação do relatorio_final.pdf
+    - Melhorias na documentação
+
+6. **Teste Cucumber**
+    - Responsável: Erick Hideki Taira
+    - Melhoria dos teste Cucumber
+    - Melhorias nos testes
+
+### Documentação
+Para informações mais detalhadas consulte o documento `relatorio_final.pdf`.
+
 ## Links Importantes
 - [Repositório no Github](https://github.com/BlueyHeeler/CAMAAR)
 
