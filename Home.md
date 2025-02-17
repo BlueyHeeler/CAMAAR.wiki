@@ -37,7 +37,7 @@
   - Deve ser possível interagir com os botões: "Importar Dados", "Editar Template", "Enviar Forms" e "Resultados".
   - Caso o botão "Gerenciamento" não seja exibido, o sistema está em estado inválido.
 - **Responsável**: Erick Hideki Taira
-- **Status**: Em andamento
+- **Status**: Feito
 
 ### Funcionalidade 3: [Create_template]
 - **Descrição**: Permite que o administrador crie templates para melhor gerenciar os modelos do sistema.
@@ -47,7 +47,7 @@
   - Caso os campos obrigatórios não sejam preenchidos, o sistema deve exibir a mensagem de erro "Fill in the fields".
   - Após a criação bem-sucedida, o novo template deve ser exibido na página de templates.
 - **Responsável**: Guilherme de Melo Carozo
-- **Status**: Em andamento
+- **Status**: Feito
 
 ### Funcionalidade 4: [Homepage_estudante]
 - **Descrição**: Permite que o usuário com perfil de PARTICIPANTE visualize a página inicial e gerencie sua conta e avaliações de cursos.
@@ -57,7 +57,7 @@
   - O usuário deve conseguir selecionar um curso específico e responder ao formulário de avaliação.
   - O formulário de avaliação deve ser enviado corretamente após o preenchimento.
 - **Responsável**: Davi de Araujo Garcez Bueno
-- **Status**: Em andamento
+- **Status**: Feito
 
 ### Funcionalidade 5: [Register]
 - **Descrição**: Permite que visitantes do sistema criem uma conta para acessar suas funcionalidades como um usuário do sistema.
@@ -78,7 +78,7 @@
   - Caso o formulário não seja associado corretamente, o sistema deve notificar o erro.
   - A página deve carregar corretamente; falhas no carregamento ou na funcionalidade são estados inválidos.
 - **Responsável**: Erick Hideki Taira
-- **Status**: Em andamento
+- **Status**: Feito
 
 
 ---
