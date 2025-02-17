@@ -107,7 +107,7 @@ Com base na pontuação das histórias, a velocidade do grupo na Sprint 1 foi 25
 
 ## Sprint-3 (Final)
 ### Entregas e Responsabilidades
-1. **Desenvolvimento de Novas Features**
+1. **Desenvolvimento de Features que estavam faltando**
     - Responsável: Erick Hideki Taira
     - Implementação de funcionalidades adicionais
     - Melhorias na interface do usuário
